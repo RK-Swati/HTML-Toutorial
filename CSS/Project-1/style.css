@@ -1,0 +1,200 @@
+/* CSS comments */
+
+body {
+    background-color: #f7f2ff;
+    color: #30213f;
+
+    font-family: Arial, sans-serif;
+
+    margin: 0;
+    padding: 35px;
+}
+
+
+/* Main heading */
+
+center:first-of-type {
+    background-color: #5a189a;
+
+    color: white;
+
+    padding: 35px 20px;
+
+    margin: -35px -35px 35px -35px;
+
+    border-bottom: 5px solid #c77dff;
+}
+
+
+center:first-of-type h1 {
+    color: white;
+
+    font-family: Arial, sans-serif;
+
+    font-size: 42px;
+
+    text-align: center;
+}
+
+
+center:first-of-type h2 {
+    color: #4b0082;
+
+    background-color: #f3e8ff;
+
+    font-size: 22px;
+
+    text-align: center;
+
+    padding: 8px 25px;
+
+    margin: 10px 0 15px 0;
+
+    border: 2px solid #c77dff;
+
+    display: inline-block;
+}
+
+
+center:first-of-type h3 {
+    color: #f3e8ff;
+
+    font-size: 18px;
+
+    text-align: center;
+}
+
+
+/* Colors */
+
+h1 {
+    color: white;
+}
+
+h2 {
+    color: #5a189a;
+}
+
+h3 {
+    color: #7b2cbf;
+}
+
+li {
+    color: #4b287d;
+}
+
+
+/* Backgrounds */
+
+p {
+    background-color: #f3e8ff;
+
+    font-size: 17px;
+
+    text-align: justify;
+
+    padding: 20px;
+
+    margin: 20px 0;
+
+    border-left: 5px solid #6a0dad;
+}
+
+
+ul {
+    background-color: #f3e8ff;
+
+    padding: 20px 35px;
+
+    margin: 20px 0;
+
+    border: 2px solid #c77dff;
+}
+
+
+li {
+    padding: 7px;
+}
+
+
+ol {
+    background-color: #eee0ff;
+
+    padding: 20px 40px;
+
+    margin: 20px 0;
+
+    border-left: 5px solid #7b2cbf;
+}
+
+
+/* Table */
+
+table {
+    width: 100%;
+
+    margin-top: 15px;
+}
+
+
+th,
+td {
+    width: 50%;
+
+    padding: 13px;
+
+    border: 1px solid #c77dff;
+
+    text-align: center;
+}
+
+
+th {
+    background-color: #6a0dad;
+
+    color: white;
+
+    font-size: 17px;
+}
+
+
+td {
+    background-color: #faf7ff;
+}
+
+
+/* Final message */
+
+center:last-of-type {
+    background-color: #e9d8ff;
+
+    padding: 18px;
+
+    margin-top: 35px;
+
+    border: 2px solid #c77dff;
+}
+
+
+center:last-of-type h3 {
+    color: #6a0dad;
+
+    font-size: 18px;
+
+    margin: 0;
+
+    text-align: center;
+}
+
+
+/* Line */
+
+hr {
+    border: none;
+
+    height: 3px;
+
+    background-color: #c77dff;
+
+    margin: 35px 0;
+}
